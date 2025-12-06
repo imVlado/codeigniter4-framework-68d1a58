@@ -1,0 +1,50 @@
+CRITICAL - 2025-11-28 17:16:07 --> Error: Class "App\Controllers\Api\UnidadModel" not found
+[Method: GET, Route: api/unidad]
+in APPPATH\Controllers\Api\Unidades.php on line 13.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Api\Unidades->index()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Unidades))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\emili\\Downloads\\vayven\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-28 17:19:38 --> Error: Class "App\Controllers\Api\UnidadModel" not found
+[Method: GET, Route: api/unidad]
+in APPPATH\Controllers\Api\Unidades.php on line 13.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Api\Unidades->index()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Unidades))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\emili\\Downloads\\vayven\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-28 17:23:47 --> Error: Class "App\Controllers\Api\UnidadModel" not found
+[Method: GET, Route: api/unidad]
+in APPPATH\Controllers\Api\Unidades.php on line 13.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Api\Unidades->index()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Unidades))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\emili\\Downloads\\vayven\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-28 17:27:51 --> Error: Class "App\Controllers\Api\UnidadModel" not found
+[Method: GET, Route: api/unidad]
+in APPPATH\Controllers\Api\Unidades.php on line 13.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Api\Unidades->index()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Unidades))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\emili\\Downloads\\vayven\\codeigniter4-framework-68d1a58\\public\\index.php')
+CRITICAL - 2025-11-28 17:27:54 --> Error: Class "App\Controllers\Api\UnidadModel" not found
+[Method: GET, Route: api/unidad]
+in APPPATH\Controllers\Api\Unidades.php on line 13.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Api\Unidades->index()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\Unidades))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\emili\\Downloads\\vayven\\codeigniter4-framework-68d1a58\\public\\index.php')
